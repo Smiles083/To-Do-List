@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <title>To-Do List App</title>
+  </head>
+  <body class="bg-gray-100 min-h-screen flex flex-col items-center p-6">
+    <h1 class="text-3xl font-bold text-purple-600 mb-6">To-Do List App</h1>
+
+    <div
+      class="bg-white p-5 rounded-lg shadow-md w-full max-w-lg flex flex-col gap-3"
+    >
+      <input
+        id="taskInput"
+        type="text"
+        placeholder="Enter task name"
+        class="border p-2 rounded-md"
+      />
+
+      <select id="categoryInput" class="border p-2 rounded-md">
+        <option value="">Select Category</option>
+        <option value="Work">Work</option>
+        <option value="Study">Home</option>
+        <option value="Personal">Personal</option>
+      </select>
+
+      <button
+        id="addBtn"
+        class="bg-purple-500 hover:bg-purple-600 text-white font-semibold p-2 rounded-md"
+      >
+        Add Task
+      </button>
+    </div>
+
+    <ul id="taskList" class="mt-6 w-full max-w-lg space-y-3"></ul>
+
+    <script src="app.js"></script>
+  </body>
+</html>
